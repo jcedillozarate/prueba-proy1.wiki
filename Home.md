@@ -1,2 +1,2 @@
 Welcome to the prueba-proy1 wiki!
-prueba6
+prueba7
